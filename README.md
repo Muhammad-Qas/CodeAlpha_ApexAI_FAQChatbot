@@ -38,6 +38,25 @@ The project is intentionally designed as a complete web application rather than 
 
 ---
 
+## 📸 Screenshots
+
+### 🏠 Home
+![Apex AI Support Home](screenshots/home.png)
+
+### 💬 Successful Chat
+![Successful Chat](screenshots/chat-success.png)
+
+### 🧠 Smart Match
+![Smart Match](screenshots/smart-match.png)
+
+### 📂 FAQ Categories
+![FAQ Categories](screenshots/categories.png)
+
+### ⚠️ Low Confidence
+![Low Confidence](screenshots/low-confidence.png)
+
+---
+
 ## ✨ Key Features
 
 | Feature | Description |
